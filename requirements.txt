@@ -1,0 +1,4 @@
+streamLit 
+pandas
+plotly
+requests 
